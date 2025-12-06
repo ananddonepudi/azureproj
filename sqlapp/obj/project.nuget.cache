@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "UiKvvcgbv9o=",
+  "dgSpecHash": "dv0cFbz+1DE=",
   "success": true,
-  "projectFilePath": "C:\\Anand\\Learning\\Learning\\Learnings\\Devops\\Projects\\sqlapp\\sqlapp\\sqlapp.csproj",
+  "projectFilePath": "C:\\Anand\\Learning\\Learning\\Learnings\\Devops\\Projects\\sqlapp-v1\\sqlapp\\sqlapp.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\admin\\.nuget\\packages\\microsoft.netcore.platforms\\3.1.0\\microsoft.netcore.platforms.3.1.0.nupkg.sha512",
     "C:\\Users\\admin\\.nuget\\packages\\microsoft.win32.registry\\4.7.0\\microsoft.win32.registry.4.7.0.nupkg.sha512",
@@ -19,9 +19,9 @@
       "code": "NU1902",
       "level": "Warning",
       "message": "Package 'System.Data.SqlClient' 4.8.3 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-8g2p-5pqh-5jmc",
-      "projectPath": "C:\\Anand\\Learning\\Learning\\Learnings\\Devops\\Projects\\sqlapp\\sqlapp\\sqlapp.csproj",
+      "projectPath": "C:\\Anand\\Learning\\Learning\\Learnings\\Devops\\Projects\\sqlapp-v1\\sqlapp\\sqlapp.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Anand\\Learning\\Learning\\Learnings\\Devops\\Projects\\sqlapp\\sqlapp\\sqlapp.csproj",
+      "filePath": "C:\\Anand\\Learning\\Learning\\Learnings\\Devops\\Projects\\sqlapp-v1\\sqlapp\\sqlapp.csproj",
       "libraryId": "System.Data.SqlClient",
       "targetGraphs": [
         "net6.0"
@@ -31,9 +31,9 @@
       "code": "NU1903",
       "level": "Warning",
       "message": "Package 'System.Data.SqlClient' 4.8.3 has a known high severity vulnerability, https://github.com/advisories/GHSA-98g6-xh36-x2p7",
-      "projectPath": "C:\\Anand\\Learning\\Learning\\Learnings\\Devops\\Projects\\sqlapp\\sqlapp\\sqlapp.csproj",
+      "projectPath": "C:\\Anand\\Learning\\Learning\\Learnings\\Devops\\Projects\\sqlapp-v1\\sqlapp\\sqlapp.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Anand\\Learning\\Learning\\Learnings\\Devops\\Projects\\sqlapp\\sqlapp\\sqlapp.csproj",
+      "filePath": "C:\\Anand\\Learning\\Learning\\Learnings\\Devops\\Projects\\sqlapp-v1\\sqlapp\\sqlapp.csproj",
       "libraryId": "System.Data.SqlClient",
       "targetGraphs": [
         "net6.0"

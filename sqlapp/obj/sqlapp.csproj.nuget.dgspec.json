@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Anand\\Learning\\Learning\\Learnings\\Devops\\Projects\\sqlapp\\sqlapp\\sqlapp.csproj": {}
+    "C:\\Anand\\Learning\\Learning\\Learnings\\Devops\\Projects\\sqlapp-v1\\sqlapp\\sqlapp.csproj": {}
   },
   "projects": {
-    "C:\\Anand\\Learning\\Learning\\Learnings\\Devops\\Projects\\sqlapp\\sqlapp\\sqlapp.csproj": {
+    "C:\\Anand\\Learning\\Learning\\Learnings\\Devops\\Projects\\sqlapp-v1\\sqlapp\\sqlapp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Anand\\Learning\\Learning\\Learnings\\Devops\\Projects\\sqlapp\\sqlapp\\sqlapp.csproj",
+        "projectUniqueName": "C:\\Anand\\Learning\\Learning\\Learnings\\Devops\\Projects\\sqlapp-v1\\sqlapp\\sqlapp.csproj",
         "projectName": "sqlapp",
-        "projectPath": "C:\\Anand\\Learning\\Learning\\Learnings\\Devops\\Projects\\sqlapp\\sqlapp\\sqlapp.csproj",
+        "projectPath": "C:\\Anand\\Learning\\Learning\\Learnings\\Devops\\Projects\\sqlapp-v1\\sqlapp\\sqlapp.csproj",
         "packagesPath": "C:\\Users\\admin\\.nuget\\packages\\",
-        "outputPath": "C:\\Anand\\Learning\\Learning\\Learnings\\Devops\\Projects\\sqlapp\\sqlapp\\obj\\",
+        "outputPath": "C:\\Anand\\Learning\\Learning\\Learnings\\Devops\\Projects\\sqlapp-v1\\sqlapp\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
